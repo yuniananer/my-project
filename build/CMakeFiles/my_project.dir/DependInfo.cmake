@@ -8,6 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/workspaces/my-project/src/app.cpp" "CMakeFiles/my_project.dir/src/app.cpp.o" "gcc" "CMakeFiles/my_project.dir/src/app.cpp.o.d"
+  "/workspaces/my-project/src/calculator.cpp" "CMakeFiles/my_project.dir/src/calculator.cpp.o" "gcc" "CMakeFiles/my_project.dir/src/calculator.cpp.o.d"
   "/workspaces/my-project/src/greetings.cpp" "CMakeFiles/my_project.dir/src/greetings.cpp.o" "gcc" "CMakeFiles/my_project.dir/src/greetings.cpp.o.d"
   "/workspaces/my-project/src/main.cpp" "CMakeFiles/my_project.dir/src/main.cpp.o" "gcc" "CMakeFiles/my_project.dir/src/main.cpp.o.d"
   )

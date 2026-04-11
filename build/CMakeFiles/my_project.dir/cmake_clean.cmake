@@ -1,4 +1,8 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/my_project.dir/src/app.cpp.o"
+  "CMakeFiles/my_project.dir/src/app.cpp.o.d"
+  "CMakeFiles/my_project.dir/src/calculator.cpp.o"
+  "CMakeFiles/my_project.dir/src/calculator.cpp.o.d"
   "CMakeFiles/my_project.dir/src/greetings.cpp.o"
   "CMakeFiles/my_project.dir/src/greetings.cpp.o.d"
   "CMakeFiles/my_project.dir/src/main.cpp.o"

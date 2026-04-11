@@ -83,10 +83,24 @@ CMakeFiles/my_project.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/my_project.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/my-project/src/main.cpp -o CMakeFiles/my_project.dir/src/main.cpp.s
 
+CMakeFiles/my_project.dir/src/app.cpp.o: CMakeFiles/my_project.dir/flags.make
+CMakeFiles/my_project.dir/src/app.cpp.o: /workspaces/my-project/src/app.cpp
+CMakeFiles/my_project.dir/src/app.cpp.o: CMakeFiles/my_project.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/my_project.dir/src/app.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/my_project.dir/src/app.cpp.o -MF CMakeFiles/my_project.dir/src/app.cpp.o.d -o CMakeFiles/my_project.dir/src/app.cpp.o -c /workspaces/my-project/src/app.cpp
+
+CMakeFiles/my_project.dir/src/app.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/my_project.dir/src/app.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspaces/my-project/src/app.cpp > CMakeFiles/my_project.dir/src/app.cpp.i
+
+CMakeFiles/my_project.dir/src/app.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/my_project.dir/src/app.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/my-project/src/app.cpp -o CMakeFiles/my_project.dir/src/app.cpp.s
+
 CMakeFiles/my_project.dir/src/greetings.cpp.o: CMakeFiles/my_project.dir/flags.make
 CMakeFiles/my_project.dir/src/greetings.cpp.o: /workspaces/my-project/src/greetings.cpp
 CMakeFiles/my_project.dir/src/greetings.cpp.o: CMakeFiles/my_project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/my_project.dir/src/greetings.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/my_project.dir/src/greetings.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/my_project.dir/src/greetings.cpp.o -MF CMakeFiles/my_project.dir/src/greetings.cpp.o.d -o CMakeFiles/my_project.dir/src/greetings.cpp.o -c /workspaces/my-project/src/greetings.cpp
 
 CMakeFiles/my_project.dir/src/greetings.cpp.i: cmake_force
@@ -97,19 +111,37 @@ CMakeFiles/my_project.dir/src/greetings.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/my_project.dir/src/greetings.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/my-project/src/greetings.cpp -o CMakeFiles/my_project.dir/src/greetings.cpp.s
 
+CMakeFiles/my_project.dir/src/calculator.cpp.o: CMakeFiles/my_project.dir/flags.make
+CMakeFiles/my_project.dir/src/calculator.cpp.o: /workspaces/my-project/src/calculator.cpp
+CMakeFiles/my_project.dir/src/calculator.cpp.o: CMakeFiles/my_project.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/my_project.dir/src/calculator.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/my_project.dir/src/calculator.cpp.o -MF CMakeFiles/my_project.dir/src/calculator.cpp.o.d -o CMakeFiles/my_project.dir/src/calculator.cpp.o -c /workspaces/my-project/src/calculator.cpp
+
+CMakeFiles/my_project.dir/src/calculator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/my_project.dir/src/calculator.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspaces/my-project/src/calculator.cpp > CMakeFiles/my_project.dir/src/calculator.cpp.i
+
+CMakeFiles/my_project.dir/src/calculator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/my_project.dir/src/calculator.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspaces/my-project/src/calculator.cpp -o CMakeFiles/my_project.dir/src/calculator.cpp.s
+
 # Object files for target my_project
 my_project_OBJECTS = \
 "CMakeFiles/my_project.dir/src/main.cpp.o" \
-"CMakeFiles/my_project.dir/src/greetings.cpp.o"
+"CMakeFiles/my_project.dir/src/app.cpp.o" \
+"CMakeFiles/my_project.dir/src/greetings.cpp.o" \
+"CMakeFiles/my_project.dir/src/calculator.cpp.o"
 
 # External object files for target my_project
 my_project_EXTERNAL_OBJECTS =
 
 my_project: CMakeFiles/my_project.dir/src/main.cpp.o
+my_project: CMakeFiles/my_project.dir/src/app.cpp.o
 my_project: CMakeFiles/my_project.dir/src/greetings.cpp.o
+my_project: CMakeFiles/my_project.dir/src/calculator.cpp.o
 my_project: CMakeFiles/my_project.dir/build.make
 my_project: CMakeFiles/my_project.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable my_project"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspaces/my-project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable my_project"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/my_project.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
