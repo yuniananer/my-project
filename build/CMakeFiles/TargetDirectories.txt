@@ -1,0 +1,3 @@
+/workspaces/my-project/build/CMakeFiles/my_project.dir
+/workspaces/my-project/build/CMakeFiles/edit_cache.dir
+/workspaces/my-project/build/CMakeFiles/rebuild_cache.dir

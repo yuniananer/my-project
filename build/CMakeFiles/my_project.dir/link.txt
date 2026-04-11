@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/my_project.dir/src/main.cpp.o CMakeFiles/my_project.dir/src/greetings.cpp.o -o my_project 
